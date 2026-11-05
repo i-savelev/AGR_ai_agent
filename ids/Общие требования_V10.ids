@@ -1,0 +1,1177 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ids xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd" xmlns="http://standards.buildingsmart.org/IDS">
+  <info>
+    <title>Раздел ЦИМ: Архитектурные решения</title>
+    <version>1.0</version>
+    <author>KolosovPD@str.mos.ru</author>
+    <date>2025-08-12</date>
+  </info>
+  <specifications>
+    <specification name="Помещение&#xA;Класс IFC: IfcSpace" ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCSPACE</simpleValue>
+          </name>
+        </entity>
+        <property dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>RusSet_AGR</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_StudioApart</simpleValue>
+          </baseName>
+        </property>
+      </applicability>
+      <requirements>
+        <property cardinality="required" instructions="Код помещения и зоны&#xA;МССК&#xA;" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_SpaceAndZone_Code</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование&#xA;" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование помещения и зоны МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_SpaceAndZone_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Площадь" dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Area</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер объекта (корпуса)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер подобъекта (секции)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object_Sub</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Категория функциональной зоны" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Identification</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Zone</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Группа помещений" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Identification</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Group_Type</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер группы помещений" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Identification</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Group_Number</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер помещения" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Identification</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Number</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Подземный этаж" dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>RusSet_AGR</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_BasementFloor</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Плавающая высотная отметка уровня" dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>RusSet_AGR</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_GroundFloor</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Студия (тип квартиры)" dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>RusSet_AGR</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_StudioApart</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Стена, перегородка Класс IFC: IfcWall" ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCWALL</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property cardinality="required" instructions="Код элемента МССК " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Code</simpleValue>
+          </baseName>
+          <value>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="ЭЛ 20 20 06" />
+              <xs:enumeration value="ЭЛ 30 10 15" />
+              <xs:enumeration value="ЭЛ 30 10 20" />
+              <xs:enumeration value="ЭЛ 30 10 36" />
+              <xs:enumeration value="ЭЛ 30 10 75" />
+              <xs:enumeration value="ЭЛ 30 10 76" />
+              <xs:enumeration value="ЭЛ 30 10 77" />
+              <xs:enumeration value="ЭЛ 30 10 78" />
+              <xs:enumeration value="ЭЛ 30 10 79" />
+              <xs:enumeration value="ЭЛ 30 16 77" />
+              <xs:enumeration value="ЭЛ 30 16 78" />
+            </xs:restriction>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Наименование " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование элемента&#xA;МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Толщина" dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Thickness</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер объекта (корпуса)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер подобъекта (секции) " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object_Sub</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Колонна, пилястра&#xA;Класс IFC: IfcColumn " ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCCOLUMN</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property cardinality="required" instructions="Код элемента МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Code</simpleValue>
+          </baseName>
+          <value>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="ЭЛ 30 16 15" />
+              <xs:enumeration value="ЭЛ 30 16 25" />
+              <xs:enumeration value="ЭЛ 30 16 40" />
+              <xs:enumeration value="ЭЛ 30 16 42" />
+              <xs:enumeration value="ЭЛ 30 16 50" />
+              <xs:enumeration value="ЭЛ 30 16 51" />
+            </xs:restriction>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Наименование " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование элемента&#xA;МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Ширина " dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Width</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Высота " dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Height</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Диаметр" dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Diameter</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер объекта (корпуса)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер подобъекта (секции)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object_Sub</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Лестница &#xA;Класс IFC: IfcStair " ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="IFCSTAIR" />
+              <xs:enumeration value="IFCSTAIRFLIGHT" />
+            </xs:restriction>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property cardinality="required" instructions="Код элемента МССК " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Code</simpleValue>
+          </baseName>
+          <value>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="ЭЛ 30 24 30" />
+              <xs:enumeration value="ЭЛ 30 24 35" />
+              <xs:enumeration value="ЭЛ 30 24 10" />
+            </xs:restriction>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Наименование" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование элемента&#xA;МССК&#xA;" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер объекта (корпуса) " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер подобъекта (секции)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object_Sub</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Пандус, рампа &#xA;Класс IFC: IfcRamp " ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCRAMP</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property cardinality="required" instructions="Код элемента МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Code</simpleValue>
+          </baseName>
+          <value>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="ЭЛ 30 24 40" />
+              <xs:enumeration value="ЭЛ 30 24 60" />
+            </xs:restriction>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Наименование" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование элемента&#xA;МССК&#xA;" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Уклон" dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Slope</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер объекта (корпуса) " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер подобъекта (секции) " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object_Sub</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Окно, балконный блок&#xA;Класс IFC: IfcWindow" ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCWINDOW</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property cardinality="required" instructions="Код элемента МССК " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Code</simpleValue>
+          </baseName>
+          <value>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="ЭЛ 20 30 24" />
+              <xs:enumeration value="ЭЛ 30 18 09" />
+              <xs:enumeration value="ЭЛ 30 18 40" />
+              <xs:enumeration value="ЭЛ 30 18 52" />
+              <xs:enumeration value="ЭЛ 30 18 52 10" />
+            </xs:restriction>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Код материала МССК " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Material_Code</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование материала&#xA;МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Material_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование элемента&#xA;МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Ширина" dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Width</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Высота" dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Height</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер объекта (корпуса) " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер подобъекта (секции) " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object_Sub</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Дверь, ворота, люк&#xA;Класс IFC: IfcDoor" ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCDOOR</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property cardinality="required" instructions="Код элемента МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Code</simpleValue>
+          </baseName>
+          <value>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="ЭЛ 30 18 20" />
+              <xs:enumeration value="ЭЛ 30 18 20 01" />
+              <xs:enumeration value="ЭЛ 30 18 20 02" />
+              <xs:enumeration value="ЭЛ 30 18 30" />
+              <xs:enumeration value="ЭЛ 30 18 30 10" />
+              <xs:enumeration value="ЭЛ 30 18 30 20" />
+              <xs:enumeration value="ЭЛ 30 18 30 30" />
+              <xs:enumeration value="ЭЛ 30 18 30 31" />
+              <xs:enumeration value="ЭЛ 30 18 50" />
+              <xs:enumeration value="ЭЛ 30 18 50 10" />
+              <xs:enumeration value="ЭЛ 30 18 50 20" />
+              <xs:enumeration value="ЭЛ 35 01 01" />
+              <xs:enumeration value="ЭЛ 35 01 02" />
+              <xs:enumeration value="ЭЛ 40 50 27 06" />
+            </xs:restriction>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Код материала МССК " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Material_Code</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование материала&#xA;МССК&#xA;" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Material_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование элемента&#xA;МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Ширина" dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Width</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Высота" dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Height</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер объекта (корпуса) " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер подобъекта (секции)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object_Sub</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Фасад, витраж&#xA;Класс IFC: IfcCurtainWall " ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCCURTAINWALL</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property cardinality="required" instructions="Код элемента МССК " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Code</simpleValue>
+          </baseName>
+          <value>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="ЭЛ 30 10 10" />
+              <xs:enumeration value="ЭЛ 30 10 35" />
+              <xs:enumeration value="ЭЛ 30 10 60" />
+              <xs:enumeration value="ЭЛ 30 10 61" />
+            </xs:restriction>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Код материала МССК " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Material_Code</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование материала&#xA;МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Material_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование элемента&#xA;МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Толщина " dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Thickness</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер объекта (корпуса) " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер подобъекта (секции)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object_Sub</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Импост витражной системы (навесного фасада) Класс IFC: IfcMember" ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCMEMBER</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property cardinality="required" instructions="Код элемента МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Code</simpleValue>
+          </baseName>
+          <value>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="ЭЛ 30 10 10 20" />
+              <xs:enumeration value="ЭЛ 30 10 61 02" />
+              <xs:enumeration value="ЭЛ 30 12 50" />
+            </xs:restriction>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Код материала МССК " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Material_Code</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование материала&#xA;МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Material_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер объекта (корпуса)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер подобъекта (секции) " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object_Sub</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Панель витражной системы (навесного фасада)&#xA;Класс IFC: IfcPlate" ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCPLATE</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property cardinality="required" instructions="Код элемента МССК " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Code</simpleValue>
+          </baseName>
+          <value>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="ЭЛ 30 10 10 10" />
+              <xs:enumeration value="ЭЛ 30 10 61 01" />
+            </xs:restriction>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Код материала МССК " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Material_Code</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование материала&#xA;МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Material_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование элемента&#xA;МССК " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер объекта (корпуса) " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер подобъекта (секции) " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object_Sub</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Перекрытие Класс IFC: IfcSlab" ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCSLAB</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property cardinality="required" instructions="Код элемента МССК " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Code</simpleValue>
+          </baseName>
+          <value>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="ЭЛ 30 10 40" />
+              <xs:enumeration value="ЭЛ 30 10 56" />
+              <xs:enumeration value="ЭЛ 30 10 57" />
+              <xs:enumeration value="ЭЛ 30 10 58" />
+              <xs:enumeration value="ЭЛ 30 10 80" />
+              <xs:enumeration value="ЭЛ 30 16 25" />
+              <xs:enumeration value="ЭЛ 30 24 20" />
+              <xs:enumeration value="ЭЛ 30 24 50" />
+              <xs:enumeration value="ЭЛ 30 24 51" />
+              <xs:enumeration value="ЭЛ 60 20 13" />
+              <xs:enumeration value="ЭЛ 10 10 30 04" />
+            </xs:restriction>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Наименование " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Наименование элемента&#xA;МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_Element_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Толщина" dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Thickness</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер объекта (корпуса)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер подобъекта (секции) " dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object_Sub</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Зона (СПП в ГНС)&#xA;Класс IFC: IfcSpace" ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCSPACE</simpleValue>
+          </name>
+        </entity>
+        <property dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Identification</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Zone</simpleValue>
+          </baseName>
+          <value>
+            <simpleValue>СПП в ГНС</simpleValue>
+          </value>
+        </property>
+        <property dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>RusSet_AGR</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_ResidentalRoom</simpleValue>
+          </baseName>
+        </property>
+      </applicability>
+      <requirements>
+        <property cardinality="required" instructions="Код помещения и зоны&#xA;МССК&#xA;" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_SpaceAndZone_Code</simpleValue>
+          </baseName>
+          <value>
+            <simpleValue>-</simpleValue>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Наименование&#xA;" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Name</simpleValue>
+          </baseName>
+          <value>
+            <simpleValue>СПП в ГНС</simpleValue>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Наименование помещения и зоны МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_SpaceAndZone_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Площадь" dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Area</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер объекта (корпуса)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер подобъекта (секции)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object_Sub</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Категория функциональной зоны" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Identification</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Zone</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Подземный этаж" dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>RusSet_AGR</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_BasementFloor</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Плавающая высотная отметка уровня" dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>RusSet_AGR</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_GroundFloor</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Жилая зона" dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>RusSet_AGR</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_ResidentalRoom</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Зона (Общая площадь)&#xA;Класс IFC: IfcSpace" ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCSPACE</simpleValue>
+          </name>
+        </entity>
+        <property dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Identification</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Zone</simpleValue>
+          </baseName>
+          <value>
+            <simpleValue>Общая площадь</simpleValue>
+          </value>
+        </property>
+        <property dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>RusSet_AGR</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_ResidentalRoom</simpleValue>
+          </baseName>
+        </property>
+      </applicability>
+      <requirements>
+        <property cardinality="required" instructions="Код помещения и зоны&#xA;МССК&#xA;" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_SpaceAndZone_Code</simpleValue>
+          </baseName>
+          <value>
+            <simpleValue>ПЗ 03</simpleValue>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Наименование&#xA;" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Name</simpleValue>
+          </baseName>
+          <value>
+            <simpleValue>Общая площадь</simpleValue>
+          </value>
+        </property>
+        <property cardinality="required" instructions="Наименование помещения и зоны МССК" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Common</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_MSSK_SpaceAndZone_Name</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Площадь" dataType="IFCREAL">
+          <propertySet>
+            <simpleValue>RusSet_Quantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Area</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер объекта (корпуса)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Номер подобъекта (секции)" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Location</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Object_Sub</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Категория функциональной зоны" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Identification</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_Zone</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Подземный этаж" dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>RusSet_AGR</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_BasementFloor</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Плавающая высотная отметка уровня" dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>RusSet_AGR</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_GroundFloor</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" instructions="Жилая зона" dataType="IFCBOOLEAN">
+          <propertySet>
+            <simpleValue>RusSet_AGR</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_ResidentalRoom</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Объект&#xA;Класс IFC: IfcBuilding" ifcVersion="IFC4">
+      <applicability minOccurs="1" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCBUILDING</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property cardinality="required" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Project</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_ProjectName</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" dataType="IFCTEXT">
+          <propertySet>
+            <simpleValue>RusSet_Project</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_BuildingAddress</simpleValue>
+          </baseName>
+        </property>
+        <property cardinality="required" dataType="IFCTEXT">
+          <propertySet>
+            <xs:restriction base="xs:string">
+              <xs:pattern value="RusSet_AGR" />
+            </xs:restriction>
+          </propertySet>
+          <baseName>
+            <simpleValue>RUS_FNO</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+  </specifications>
+</ids>

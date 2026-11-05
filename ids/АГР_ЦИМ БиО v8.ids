@@ -1,5 +1,5 @@
 <ids:ids xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd" xmlns:ids="http://standards.buildingsmart.org/IDS">
-  <!--edited with usBIM.IDSeditor 2.3.20.0 (http://www.accasoftware.com)-->
+  <!--Edited with usBIM.IDSeditor 2.4.6 (http://www.accasoftware.com)-->
   <ids:info>
     <ids:title>АГР_ЦИМ ПС_ЦИМ БиО</ids:title>
   </ids:info>
